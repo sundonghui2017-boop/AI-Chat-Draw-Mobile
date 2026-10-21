@@ -12,6 +12,8 @@ A lightweight, mobile-first AI chat and drawing web app — one self-contained H
 ![No Build](https://img.shields.io/badge/no%20build-%E2%9C%93-orange)
 ![Offline](https://img.shields.io/badge/dependencies-inlined%20%E2%9C%93-blueviolet)
 
+**📘 [Engineering notes](./ENGINEERING.md)** — how the streaming layer, render pipeline and storage are built, and the bugs each one solves.
+
 </div>
 
 ---
@@ -109,9 +111,10 @@ The settings panel can be protected by a password. This build ships **without** 
 
 ```
 📦 AI-Chat-Draw-Mobile
-├── 📄 index.html       # Single-page app — every library inlined
-├── 📄 README.md        # Documentation
-└── 📄 LICENSE          # MIT License
+├── 📄 index.html        # Single-page app — every library inlined
+├── 📄 README.md         # Documentation
+├── 📄 ENGINEERING.md    # Engineering notes: architecture and solved problems
+└── 📄 LICENSE           # MIT License
 ```
 
 ---
